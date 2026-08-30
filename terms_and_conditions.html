@@ -111,8 +111,8 @@
 <!-- Hero Section -->
 <!-- TopNavBar Shared Component -->
 <header class="bg-surface dark:bg-primary shadow-sm docked full-width top-0 sticky z-50">
-<div class="flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto">
-<a class="flex items-center gap-3 text-headline-md font-headline-md font-bold text-primary dark:text-on-primary" href="index.html">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<a class="flex items-center gap-2 md:gap-3 text-headline-md font-headline-md font-bold text-primary dark:text-on-primary text-xl md:text-2xl" href="index.html">
                 <img src="assets/logo.png" alt="Ever Grace Logo" class="h-12 w-auto">
                 Ever Grace Public School
             </a>
@@ -128,10 +128,24 @@
                 Apply Now
             </a>
 <!-- Mobile Menu Toggle -->
-<button class="md:hidden text-primary p-2">
+<button id="mobile-menu-btn" class="md:hidden text-primary p-2 focus:outline-none">
 <span class="material-symbols-outlined" data-icon="menu">menu</span>
 </button>
 </div>
+
+<!-- Mobile Menu Dropdown -->
+<div id="mobile-menu" class="hidden md:hidden bg-surface dark:bg-primary border-t border-surface-variant absolute top-full w-full left-0 shadow-lg z-50">
+    <nav class="flex flex-col p-4 gap-4">
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="index.html">Home</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="about.html">About Us</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="admissions.html">Admissions</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="faculty.html">Faculty</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="gallery.html">Gallery</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="notice_board.html">Notice Board</a>
+        <a class="bg-primary text-on-primary font-label-md text-label-md px-6 py-2 rounded-lg text-center hover:bg-secondary transition-colors" href="admissions.html">Apply Now</a>
+    </nav>
+</div>
+
 </header>
 <!-- Main Content Canvas -->
 <div class="px-margin-mobile md:px-margin-desktop py-12">
